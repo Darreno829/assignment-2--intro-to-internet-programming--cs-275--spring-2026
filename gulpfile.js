@@ -41,6 +41,6 @@ const build = () =>
     .pipe(htmlmin({ collapseWhitespace: true }))
     .pipe(dest('prod'));
 
-// ✅ THIS IS WHAT YOU WERE MISSING
+
 exports.default = series(lintJS, lintCSS, transpileJS, serve);
 exports.build = build;

@@ -9,27 +9,63 @@
 //
 // DON’T PROCEED UNTIL YOU’RE SURE STYLELINT AND EDITORCONFIG ARE WORKING RIGHT
 // -------------------------------------------------------------------------- */
-abcdef {
-     color: cs275
+body {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.4;
+  overflow: hidden;
 }
 
+h1 {
+  font-size: 2rem;
+  line-height: 1.1875;
+  text-align: center;
+  margin: 20px 0;
+}
 
+.carousel {
+  position: relative;
+  width: 640px;
+  margin: 0 auto;
+  overflow: hidden;
+}
 
+.carousel-slides {
+  display: flex;
+  position: relative;
+  left: 0;
+  transition: left 0.5s ease;
+  width: max-content;
+}
 
+.slide {
+  width: 640px;
+  flex-shrink: 0;
+}
 
+.slide img {
+  width: 100%;
+  display: block;
+}
 
+.carousel-navigation {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  z-index: 10;
+  pointer-events: none;
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+.carousel-navigation a {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
